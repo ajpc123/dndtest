@@ -1,0 +1,63 @@
+<!doctype html><!--created by google earth images downloader https://www.allmapsoft.com/geid-->
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title>leaflet-allmapsoft.com-geid</title>
+<link rel="stylesheet" href="./leaflet/leaflet.css"/>
+<script src="./leaflet/leaflet.js"></script>
+<style>
+	html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;}
+	#allmapsoft-com-map{width:100%;height:100%;}
+</style>
+</head>
+<body>
+<div id="allmapsoft-com-map"></div>
+<script>
+
+	var temp_zoom1=10;
+	var temp_zoom2=18;
+	temp_zoom1=temp_zoom1-2;
+	temp_zoom2=temp_zoom2-2;
+	if(temp_zoom1<1)temp_zoom1=1;
+	if(temp_zoom2<1)temp_zoom2=1;
+
+	var map=L.map('allmapsoft-com-map',
+	{
+		crs:L.CRS.EPSG4326,
+		center:[45.8500003814698,-115.29999923706],
+		zoom:temp_zoom1,
+		tileSize:256,
+		zoomOffset:2,
+		minZoom:temp_zoom1,
+		maxZoom:temp_zoom2,
+	});
+
+	L.TileLayer.Custom = L.TileLayer.extend(
+	{
+		getTileUrl : function(coords)
+		{
+			var xx=coords.x;
+			var yy=coords.y;
+			var zz=coords.z+2;
+			var yytop=Math.pow(2,coords.z);
+			var yybottom=Math.pow(2,coords.z-1);
+			var yytemp=yytop-yy;
+			var yyresult=yytemp+yybottom-1;
+
+			url= './8 2 2025 C/'+zz+'/'+xx+'/ges_'+xx+'_'+yyresult+'_'+zz+'.jpg';
+			return url;
+		}
+	});
+	L.tileLayer.Custom = function(){return new L.TileLayer.Custom();}
+	L.tileLayer.Custom().addTo(map);
+
+	function onMapClick(e)
+	{
+		L.popup().setLatLng(e.latlng)
+		.setContent(e.latlng.toString())
+		.openOn(map)
+	};
+	map.on('click',onMapClick);
+</script>
+</body>
+</html>

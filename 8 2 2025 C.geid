@@ -1,0 +1,99 @@
+[MapsType]
+MapsType=59
+
+[AREA]
+LeftLongitude=-115.599998474121
+RightLongitude=-115
+TopLatitude=46
+BottomLatitude=45.7000007629395
+
+Left_Longitude_download_10= -116.01562500000000
+Right_Longitude_download_10= -114.60937500000000
+Top_Latitude_download_10=   46.40625000000000
+Bottom_Latitude_download_10=   45.00000000000000
+
+Left_Longitude_download_11= -115.66406250000000
+Right_Longitude_download_11= -114.96093750000000
+Top_Latitude_download_11=   46.05468750000000
+Bottom_Latitude_download_11=   45.35156250000000
+
+Left_Longitude_download_12= -115.66406250000000
+Right_Longitude_download_12= -114.96093750000000
+Top_Latitude_download_12=   46.05468750000000
+Bottom_Latitude_download_12=   45.52734375000000
+
+Left_Longitude_download_13= -115.66406250000000
+Right_Longitude_download_13= -114.96093750000000
+Top_Latitude_download_13=   46.05468750000000
+Bottom_Latitude_download_13=   45.61523437500000
+
+Left_Longitude_download_14= -115.62011718750000
+Right_Longitude_download_14= -114.96093750000000
+Top_Latitude_download_14=   46.01074218750000
+Bottom_Latitude_download_14=   45.65917968750000
+
+Left_Longitude_download_15= -115.62011718750000
+Right_Longitude_download_15= -114.98291015625000
+Top_Latitude_download_15=   46.01074218750000
+Bottom_Latitude_download_15=   45.68115234375000
+
+Left_Longitude_download_16= -115.60913085937500
+Right_Longitude_download_16= -114.99389648437500
+Top_Latitude_download_16=   46.01074218750000
+Bottom_Latitude_download_16=   45.69213867187500
+
+Left_Longitude_download_17= -115.60363769531250
+Right_Longitude_download_17= -114.99938964843750
+Top_Latitude_download_17=   46.00524902343750
+Bottom_Latitude_download_17=   45.69763183593750
+
+Left_Longitude_download_18= -115.60089111328125
+Right_Longitude_download_18= -114.99938964843750
+Top_Latitude_download_18=   46.00250244140625
+Bottom_Latitude_download_18=   45.69763183593750
+
+[Zoom]
+Zoom1=10
+Zoom2=18
+
+[XY]
+MinX_10=91
+MinY_10=320
+MaxX_10=92
+MaxY_10=321
+MinX_11=183
+MinY_11=641
+MaxX_11=184
+MaxY_11=642
+MinX_12=366
+MinY_12=1283
+MaxX_12=369
+MaxY_12=1285
+MinX_13=732
+MinY_13=2567
+MaxX_13=739
+MaxY_13=2571
+MinX_14=1465
+MinY_14=5135
+MaxX_14=1479
+MaxY_14=5142
+MinX_15=2930
+MinY_15=10271
+MaxX_15=2958
+MaxY_15=10285
+MinX_16=5861
+MinY_16=20543
+MaxX_16=5916
+MaxY_16=20571
+MinX_17=11723
+MinY_17=41087
+MaxX_17=11832
+MaxY_17=41142
+MinX_18=23447
+MinY_18=82174
+MaxX_18=23665
+MaxY_18=82284
+
+[FolderStyle]
+FolderStyleValue=2
+
